@@ -2,17 +2,6 @@
 
 **Front-End Developer** · **Aspiring UX/UI Designer** ✨
 
-I build clean, responsive interfaces and care about how they look *and* how they feel to use. I like turning Figma designs into polished, pixel-perfect web experiences.
-
----
-
-## 🛠️ About Me
-
-- 💻 I code with React, Next.js, and Tailwind CSS
-- 🎨 I'm growing my skills in UX/UI design, from wireframes to final screens
-- 🌱 Always learning, always improving my craft
-- 📫 Let's connect below!
-
 ---
 
 ## 🧰 Tech Stack
@@ -51,8 +40,7 @@ I build clean, responsive interfaces and care about how they look *and* how they
 ## 🌐 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-konrice--blip-181717?style=flat-square&logo=github)](https://github.com/konrice-blip)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-username)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:raizaliteratos@example.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF69B4?style=flat-square&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
 
 ---
