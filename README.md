@@ -42,7 +42,6 @@
   <img src="https://img.shields.io/badge/ibisPaint_X-FF4F81?style=for-the-badge" />
 </p>
 
-<hr>
 
 <h2 align="center">🌐 Connect With Me 🌐</h2>
 
@@ -58,6 +57,5 @@
   </a>
 </p>
 
-<hr>
 
 <p align="center"><i>Thanks for stopping by! ⭐</i></p>
