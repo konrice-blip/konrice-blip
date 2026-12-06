@@ -7,7 +7,7 @@
 
 <hr>
 
-<h2 align="center">🧰 Tech Stack</h2>
+<h3 align="center">🧰 Tech Stack</h3>
 
 <h4 align="center">Languages</h4>
 <p align="center">
@@ -42,8 +42,7 @@
   <img src="https://img.shields.io/badge/ibisPaint_X-FF4F81?style=for-the-badge" />
 </p>
 
-
-<h2 align="center">🌐 Connect With Me 🌐</h2>
+<h3 align="center">🌐 Connect With Me 🌐</h3>
 
 <p align="center">
   <a href="https://github.com/konrice-blip">
@@ -56,6 +55,5 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
 </p>
-
 
 <p align="center"><i>Thanks for stopping by! ⭐</i></p>
