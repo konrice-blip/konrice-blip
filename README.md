@@ -2,22 +2,7 @@
 
 <p align="center">
   <b>Front-End Developer</b> · <b>Aspiring UX/UI Designer</b> ✨
-</p>
-
-<p align="center">
-  I build clean, responsive interfaces and care about how they look <i>and</i> how they feel to use.<br>
-  I like turning Figma designs into polished, pixel-perfect web experiences.
-</p>
-
-<hr>
-
-<h2 align="center">🛠️ About Me</h2>
-
-<p align="center">
-  💻 I code with React, Next.js, and Tailwind CSS<br>
-  🎨 I'm growing my skills in UX/UI design, from wireframes to final screens<br>
-  🌱 Always learning, always improving my craft<br>
-  📫 Let's connect below!
+  [PORTOFLIO LINK(COMING SOON)]
 </p>
 
 <hr>
@@ -59,7 +44,7 @@
 
 <hr>
 
-<h2 align="center">🌐 Connect With Me</h2>
+<h2 align="center">🌐 Connect With Me 🌐</h2>
 
 <p align="center">
   <a href="https://github.com/konrice-blip">
@@ -70,9 +55,6 @@
   </a>
   <a href="https://www.linkedin.com/in/your-username">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://your-portfolio-link.com">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-FF69B4?style=flat-square&logo=vercel&logoColor=white" />
   </a>
 </p>
 
