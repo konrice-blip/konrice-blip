@@ -2,8 +2,8 @@
 
 <p align="center">
   <b>Front-End Developer</b> · <b>Aspiring UX/UI Designer</b> ✨
-  [PORTOFLIO LINK(COMING SOON)]
 </p>
+<p align="center">[PORTOFLIO LINK(COMING SOON)]</p>
 
 <hr>
 
