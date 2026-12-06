@@ -41,7 +41,7 @@
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
   <img src="https://img.shields.io/badge/ibisPaint_X-FF4F81?style=for-the-badge" />
 </p>
-
+<hr>
 <h3 align="center">🌐 Connect With Me 🌐</h3>
 
 <p align="center">
