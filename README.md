@@ -4,7 +4,19 @@
   <b>Front-End Developer</b> · <b>Aspiring UX/UI Designer</b> ✨
 </p>
 <p align="center"><b>[PORTOFLIO LINK(COMING SOON)]</b></p>
+<h3 align="center">🌐 Connect With Me 🌐</h3>
 
+<p align="center">
+  <a href="https://github.com/konrice-blip">
+    <img src="https://img.shields.io/badge/GitHub-konrice--blip-181717?style=flat-square&logo=github" />
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/your-username">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 <hr>
 
 <h3 align="center">🧰 Tech Stack</h3>
@@ -28,18 +40,5 @@
   <img src="https://img.shields.io/badge/ibisPaint_X-FF4F81?style=for-the-badge" />
 </p>
 <hr>
-<h3 align="center">🌐 Connect With Me 🌐</h3>
-
-<p align="center">
-  <a href="https://github.com/konrice-blip">
-    <img src="https://img.shields.io/badge/GitHub-konrice--blip-181717?style=flat-square&logo=github" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/your-username">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-</p>
 
 <p align="center"><i>Thanks for stopping by! ⭐</i></p>
