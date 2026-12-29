@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Raiza Jeniss 👋</h1>
 
 <p align="center">
-  <b>Front-End Developer</b> · <b>Aspiring UX/UI Designer</b> ✨
+  <b>Front-End Developer</b> 
 </p>
 <p align="center"><b>[PORTOFLIO LINK(COMING SOON)]</b></p>
 <h3 align="center">🌐 Connect With Me 🌐</h3>
