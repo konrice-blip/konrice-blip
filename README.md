@@ -10,10 +10,10 @@
   <a href="https://github.com/konrice-blip">
     <img src="https://img.shields.io/badge/GitHub-konrice--blip-181717?style=flat-square&logo=github" />
   </a>
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:raizaliteratos@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/your-username">
+  <a href="https://www.linkedin.com/in/raiza-literatos">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
 </p>
